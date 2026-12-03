@@ -85,6 +85,7 @@ export const SEED = [
   { id: 'm8', name: 'Steak Tonight 2 (สเต็ก ทูไนท์)', area: 'in', tags: ['western'], note: 'ร้านประจำ', mapsUrl: 'https://maps.app.goo.gl/JqywRJTfzi2mXgq46', mine: true },
   { id: 'm9', name: 'สุกี้ตี๋น้อย พลัส ภูเก็ต (สามกอง)', area: 'in', tags: ['grill', 'chinese'], note: 'สุกี้/ชาบู ย่านสามกอง', mapsUrl: 'https://maps.app.goo.gl/Q7PmQxntLPMSCf6T8' },
   { id: 'm10', name: 'คุณไดโน กุ้งแช่น้ำปลา', area: 'in', tags: ['seafood', 'spicy'], dish: 'กุ้งแช่น้ำปลา', note: 'เพิ่มจากลิงก์แผนที่ของคุณ', mapsUrl: 'https://maps.app.goo.gl/r19ddkimDjQFaPr18' },
+  { id: 'm11', name: 'Ton Mayom Kitchen', area: 'in', tags: ['south'], note: 'เพิ่มจากลิงก์แผนที่ของคุณ (ชื่อคล้ายตอมะยมที่ติด Michelin แต่ผมยังไม่ยืนยันว่าเกี่ยวกันไหม)', mapsUrl: 'https://maps.app.goo.gl/uS2rjeAwAJzK2mHp6' },
   { id: 's12', name: 'คัลแอง แอท เดอะ เพียร์ (Kan Eang @ Pier)', area: 'out', tags: ['seafood', 'dinner', 'lunch', 'seaview', 'pretty', 'b3', 'spicy'], dish: 'ซีฟู้ดสดริมทะเล', note: 'ฉลอง — ไกลจากตัวเมืองประมาณ 20 นาที' },
   { id: 's13', name: 'ตลาดอาหารทะเลราไวย์ (Rawai Seafood)', area: 'out', tags: ['seafood', 'dinner', 'seaview', 'local', 'b3', 'spicy'], dish: 'เลือกซีฟู้ดสด ให้ร้านปรุง', note: 'ราไวย์ — ไกลพอสมควร' },
 ]
