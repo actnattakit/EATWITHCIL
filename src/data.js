@@ -66,6 +66,14 @@ export const SEED = [
   { id: 'w10', name: 'โรตีแตวน้ำ (Roti Taew Nam)', area: 'in', tags: ['south', 'breakfast', 'local', 'b1'], dish: 'โรตี กินกับแกงเนื้อ', note: 'ติด Michelin Bib Gourmand', source: 'web' },
   { id: 'w11', name: 'ห้องข้าวต้มปลา (Hong Khao Tom Pla)', area: 'in', tags: ['south', 'local', 'b1', 'b2'], dish: 'ข้าวต้มปลา, สะเต๊ะ', note: 'ติด Michelin Bib Gourmand', source: 'web' },
   { id: 'w12', name: 'ครัวสบายรอย (Krua Sab Roi)', area: 'out', tags: ['isan', 'thai', 'local', 'b1', 'b2', 'spicy'], dish: 'ส้มตำ ผัด ต้ม อาหารจานเดียว', note: 'อ.ถลาง — คนท้องถิ่นชอบ', source: 'web' },
+  // --- From Wongnai "local restaurants Phuket" list (rating/hours as shown on Wongnai; may change). Skipped $$$$ and very touristy spots. ---
+  { id: 'n1', name: 'ร้านน้ำย้อย ภูเก็ต', area: 'in', tags: ['south', 'thai', 'lunch', 'local', 'b2'], note: 'ถนนร่วมพัฒนา เปิดแค่ช่วงกลางวัน', hours: '10:30–14:00', rating: 4.5, ratings: 204, source: 'wongnai' },
+  { id: 'n2', name: 'สังกะสี', area: 'in', tags: ['south', 'lunch', 'dinner', 'local', 'b2'], note: 'ซอยเยาวราช ตลาดใหญ่', hours: '09:00–21:00', rating: 4.3, ratings: 180, source: 'wongnai' },
+  { id: 'n3', name: 'ไม้หมอนฟอเรสต์ ภูเก็ต', area: 'in', tags: ['south', 'thai', 'seafood', 'lunch', 'dinner', 'aircon', 'b3'], note: 'ซอย 3 ถนนพังงา', hours: '11:00–23:00', rating: 4.0, ratings: 59, source: 'wongnai' },
+  { id: 'n4', name: 'โกอ่างซีฟู้ด', area: 'in', tags: ['seafood', 'dinner', 'local', 'b3'], note: 'ถนนภูเก็ต ตลาดใหญ่ ซีฟู้ดแบบคนท้องถิ่น', hours: '17:00–23:30', rating: 4.0, ratings: 130, source: 'wongnai' },
+  { id: 'n5', name: 'ครัวจงจิต บะหมี่ฮกเกี้ยน', area: 'out', tags: ['south', 'chinese', 'noodle', 'lunch', 'local', 'b1'], note: 'ใกล้ศาลเจ้ากะทู้', hours: '11:00–19:00', rating: 4.3, ratings: 42, source: 'wongnai' },
+  { id: 'n6', name: 'กาบกล้วย', area: 'out', tags: ['thai', 'lunch', 'dinner', 'late', 'b2'], note: 'ซอยพระบารมี 2 (ป่าตอง/กะทู้)', hours: '10:00–23:59', rating: 3.9, ratings: 85, source: 'wongnai' },
+  { id: 'n7', name: 'เพียงไพร', area: 'out', tags: ['thai', 'lunch', 'local', 'pretty', 'b2'], note: 'ซอยน้ำตกบางแป อ.ถลาง ไกลหน่อยแต่บรรยากาศดี', hours: '10:00–20:00', rating: 4.3, ratings: 77, source: 'wongnai' },
   { id: 's12', name: 'คัลแอง แอท เดอะ เพียร์ (Kan Eang @ Pier)', area: 'out', tags: ['seafood', 'dinner', 'lunch', 'seaview', 'pretty', 'b3', 'spicy'], dish: 'ซีฟู้ดสดริมทะเล', note: 'ฉลอง — ไกลจากตัวเมืองประมาณ 20 นาที' },
   { id: 's13', name: 'ตลาดอาหารทะเลราไวย์ (Rawai Seafood)', area: 'out', tags: ['seafood', 'dinner', 'seaview', 'local', 'b3', 'spicy'], dish: 'เลือกซีฟู้ดสด ให้ร้านปรุง', note: 'ราไวย์ — ไกลพอสมควร' },
 ]
