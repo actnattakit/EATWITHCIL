@@ -1,0 +1,58 @@
+// Categories: group -> items. Restaurants reference these ids in `tags`.
+export const GROUPS = [
+  { id: 'cuisine', th: 'ประเภทอาหาร', en: 'Cuisine' },
+  { id: 'budget', th: 'งบประมาณ', en: 'Budget' },
+  { id: 'meal', th: 'มื้อ', en: 'Meal' },
+  { id: 'vibe', th: 'บรรยากาศ', en: 'Vibe' },
+  { id: 'spice', th: 'ความเผ็ด', en: 'Spice' },
+]
+
+export const CATS = [
+  { id: 'south', g: 'cuisine', e: '🍛', th: 'อาหารใต้/ภูเก็ต', en: 'Southern / Phuket' },
+  { id: 'isan', g: 'cuisine', e: '🥗', th: 'อีสาน', en: 'Isan' },
+  { id: 'north', g: 'cuisine', e: '🍜', th: 'เหนือ', en: 'Northern' },
+  { id: 'thai', g: 'cuisine', e: '🍚', th: 'ไทย/ตามสั่ง', en: 'Thai / à la carte' },
+  { id: 'seafood', g: 'cuisine', e: '🦐', th: 'ซีฟู้ด', en: 'Seafood' },
+  { id: 'noodle', g: 'cuisine', e: '🍜', th: 'ก๋วยเตี๋ยว/เส้น', en: 'Noodles' },
+  { id: 'dimsum', g: 'cuisine', e: '🥟', th: 'ติ่มซำ/อาหารเช้า', en: 'Dim sum / breakfast' },
+  { id: 'chinese', g: 'cuisine', e: '🥢', th: 'จีน/ฮกเกี้ยน', en: 'Chinese / Hokkien' },
+  { id: 'japanese', g: 'cuisine', e: '🍣', th: 'ญี่ปุ่น', en: 'Japanese' },
+  { id: 'korean', g: 'cuisine', e: '🍖', th: 'เกาหลี', en: 'Korean' },
+  { id: 'grill', g: 'cuisine', e: '🔥', th: 'ปิ้งย่าง/ชาบู', en: 'Grill / hotpot' },
+  { id: 'western', g: 'cuisine', e: '🍝', th: 'อิตาเลียน/ฝรั่ง', en: 'Western' },
+  { id: 'cafe', g: 'cuisine', e: '☕', th: 'คาเฟ่/ของหวาน', en: 'Café / dessert' },
+  { id: 'street', g: 'cuisine', e: '🍢', th: 'สตรีทฟู้ด', en: 'Street food' },
+  { id: 'b1', g: 'budget', e: '฿', th: 'ไม่เกิน 100', en: 'Under 100' },
+  { id: 'b2', g: 'budget', e: '฿฿', th: '100–300', en: '100–300' },
+  { id: 'b3', g: 'budget', e: '฿฿฿', th: '300 ขึ้นไป', en: '300+' },
+  { id: 'breakfast', g: 'meal', e: '🌅', th: 'เช้า', en: 'Breakfast' },
+  { id: 'lunch', g: 'meal', e: '☀️', th: 'กลางวัน', en: 'Lunch' },
+  { id: 'dinner', g: 'meal', e: '🌙', th: 'เย็น', en: 'Dinner' },
+  { id: 'late', g: 'meal', e: '🦉', th: 'ดึก', en: 'Late night' },
+  { id: 'aircon', g: 'vibe', e: '❄️', th: 'ร้านแอร์', en: 'Air-con' },
+  { id: 'seaview', g: 'vibe', e: '🌊', th: 'ริมทะเล', en: 'Sea view' },
+  { id: 'local', g: 'vibe', e: '🏚️', th: 'ร้านบ้านๆ', en: 'Local & casual' },
+  { id: 'pretty', g: 'vibe', e: '📸', th: 'ถ่ายรูปสวย', en: 'Photogenic' },
+  { id: 'spicy', g: 'spice', e: '🌶️', th: 'เผ็ด', en: 'Spicy' },
+  { id: 'mild', g: 'spice', e: '🙂', th: 'ไม่เผ็ด', en: 'Mild' },
+]
+
+// Starter list. Only well-known Phuket Town spots; prices/hours are NOT included
+// because they change — check the Maps link. Use "Google Places" in the app to
+// pull fresh data, and add your own favourites / TikTok finds.
+// area: 'in' = Phuket Town (old town, Thalang, Samkong, Bang Niao...), 'out' = farther away
+export const SEED = [
+  { id: 's1', name: 'ราญา (Raya Restaurant)', area: 'in', tags: ['south', 'dinner', 'lunch', 'aircon', 'b2', 'spicy', 'pretty'], dish: 'หมูฮ้อง, แกงปูใบชะพลู, น้ำพริกกุ้งเสียบ', note: 'อาหารภูเก็ตดั้งเดิม ในบ้านชิโน-โปรตุกีส' },
+  { id: 's2', name: 'วันจัน คาเฟ่ (One Chun)', area: 'in', tags: ['south', 'chinese', 'lunch', 'dinner', 'aircon', 'b2', 'spicy'], dish: 'หมูฮ้อง, ปูผัดผงกะหรี่, เต้าหู้ทรงเครื่อง', note: 'ร้านดังอาหารภูเก็ตแท้ๆ' },
+  { id: 's3', name: 'ล็อคเทียน (Lock Tien)', area: 'in', tags: ['chinese', 'street', 'noodle', 'lunch', 'local', 'b1', 'b2', 'mild'], dish: 'หมี่ฮกเกี้ยน, โอ๊ะเอ๋ว, ขนมจีบ', note: 'ร้านเก่าแก่ในตัวเมือง' },
+  { id: 's4', name: 'หมี่ต้นโพธิ์ (Mee Ton Poe)', area: 'in', tags: ['chinese', 'noodle', 'lunch', 'dinner', 'local', 'b1', 'mild'], dish: 'หมี่ฮกเกี้ยนผัดภูเก็ต', note: 'สูตรดั้งเดิมของภูเก็ต' },
+  { id: 's5', name: 'โกปี๊เตี่ยม (Kopitiam by Wilai)', area: 'in', tags: ['south', 'dimsum', 'breakfast', 'lunch', 'aircon', 'pretty', 'b2', 'mild'], dish: 'ติ่มซำ, หมี่ผัดฮกเกี้ยน, กาแฟโบราณ', note: 'ถนนถลาง ย่านเมืองเก่า' },
+  { id: 's6', name: 'ดีบุ๊ก (Dibuk Restaurant)', area: 'in', tags: ['south', 'lunch', 'dinner', 'aircon', 'pretty', 'b2', 'spicy'], dish: 'อาหารใต้ภูเก็ต', note: 'ย่านถนนดีบุก' },
+  { id: 's7', name: 'กาจกสี (Ka Jok See)', area: 'in', tags: ['south', 'western', 'dinner', 'late', 'pretty', 'aircon', 'b3', 'spicy'], dish: 'อาหารไทย-ภูเก็ต + โชว์', note: 'ร้านบรรยากาศ เหมาะโอกาสพิเศษ' },
+  { id: 's8', name: 'สวย (Suay Restaurant)', area: 'in', tags: ['thai', 'western', 'dinner', 'aircon', 'pretty', 'b3', 'mild'], dish: 'ไทยโมเดิร์น', note: 'ไฟน์ไดน์นิ่งในเมือง' },
+  { id: 's9', name: 'ถนนคนเดินลาดใหญ่ (Sunday Walking Street)', area: 'in', tags: ['street', 'dinner', 'local', 'pretty', 'b1', 'b2', 'spicy', 'mild'], dish: 'ของกินสารพัด', note: 'ถนนถลาง วันอาทิตย์ช่วงเย็น' },
+  { id: 's10', name: 'ทอร์รี่ ไอศกรีม (Torry\'s Ice Cream)', area: 'in', tags: ['cafe', 'lunch', 'dinner', 'pretty', 'b1', 'mild'], dish: 'ไอศกรีมโฮมเมด', note: 'ซอยรมณีย์' },
+  { id: 's11', name: 'อิงค์แอนด์ไลออน (Ink & Lion Café)', area: 'in', tags: ['cafe', 'breakfast', 'lunch', 'aircon', 'pretty', 'b2', 'mild'], dish: 'กาแฟและเบเกอรี่', note: 'ซอยรมณีย์' },
+  { id: 's12', name: 'คัลแอง แอท เดอะ เพียร์ (Kan Eang @ Pier)', area: 'out', tags: ['seafood', 'dinner', 'lunch', 'seaview', 'pretty', 'b3', 'spicy'], dish: 'ซีฟู้ดสดริมทะเล', note: 'ฉลอง — ไกลจากตัวเมืองประมาณ 20 นาที' },
+  { id: 's13', name: 'ตลาดอาหารทะเลราไวย์ (Rawai Seafood)', area: 'out', tags: ['seafood', 'dinner', 'seaview', 'local', 'b3', 'spicy'], dish: 'เลือกซีฟู้ดสด ให้ร้านปรุง', note: 'ราไวย์ — ไกลพอสมควร' },
+]
