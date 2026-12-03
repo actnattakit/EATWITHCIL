@@ -13,6 +13,7 @@ export const T = {
     add: 'เพิ่มร้านเอง', name: 'ชื่อร้าน', dish: 'เมนูเด่น', note: 'โน้ต/ที่จอดรถ/เวลาเปิด', tiktokUrl: 'ลิงก์ TikTok', mapsLink: 'ลิงก์ Google Maps',
     area: 'โซน', inTown: 'ในเมือง', outTown: 'นอกโซน', tagsLabel: 'หมวดหมู่', save: 'บันทึก', del: 'ลบ',
     places: 'ค้นหาจาก Google Places', apiKey: 'Google API key (เก็บในเบราว์เซอร์นี้เท่านั้น)', search: 'ค้นหา', addIt: 'เพิ่ม',
+    mine: 'ร้านประจำของเรา', unverified: 'ยังไม่ยืนยันชื่อ/ที่ตั้งจากเว็บ เช็กแผนที่ก่อนไป',
     back: 'กลับ', myList: 'ร้านทั้งหมด', seedNote: 'ข้อมูลตั้งต้นไม่มีราคา/เวลาเปิด เพราะเปลี่ยนบ่อย — เช็กจากลิงก์แผนที่ก่อนไป',
   },
   en: {
@@ -29,6 +30,7 @@ export const T = {
     add: 'Add a place', name: 'Name', dish: 'Signature dishes', note: 'Notes / parking / hours', tiktokUrl: 'TikTok link', mapsLink: 'Google Maps link',
     area: 'Area', inTown: 'In town', outTown: 'Farther', tagsLabel: 'Categories', save: 'Save', del: 'Delete',
     places: 'Search Google Places', apiKey: 'Google API key (stored only in this browser)', search: 'Search', addIt: 'Add',
+    mine: 'Our regular', unverified: 'Name/location not yet confirmed online — check the map',
     back: 'Back', myList: 'All places', seedNote: 'Starter data has no prices/hours since they change — check the map link before going.',
   },
 }

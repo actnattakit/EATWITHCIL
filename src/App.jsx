@@ -153,6 +153,8 @@ function Swipe({ t, lang, name, deck, onSwipe, onDone }) {
           {dx > 40 && <span className="stamp yes">{t.like}</span>}
           {dx < -40 && <span className="stamp no">{t.nope}</span>}
           <h3>{r.name}</h3>
+          {r.mine && <span className="badge">⭐ {t.mine}</span>}
+          {r.verified === false && <p className="muted">⚠️ {t.unverified}</p>}
           {r.dish && <p>🍽️ {r.dish}</p>}
           {r.note && <p className="muted">{r.note}</p>}
           {r.rating && <p>⭐ {r.rating} ({r.ratings})</p>}

@@ -44,7 +44,7 @@ export function rank(deck, picks, swipes, favs = {}) {
       const p = [0, 1].map((i) => 0.5 * catScore(r, picks[i]) + 0.5 * sw[swipes[i][r.id] ?? 'ok'])
       const avg = (p[0] + p[1]) / 2
       const harmony = Math.min(p[0], p[1])
-      let score = 100 * (0.5 * avg + 0.5 * harmony) + (favs[r.id] ? 5 : 0)
+      let score = 100 * (0.5 * avg + 0.5 * harmony) + (favs[r.id] || r.mine ? 5 : 0)
       score = Math.min(100, Math.round(score))
       const both = swipes[0][r.id] === 'like' && swipes[1][r.id] === 'like'
       return { r, score, both }
